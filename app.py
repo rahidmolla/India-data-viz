@@ -6,3 +6,5 @@ import seaborn as sns
 import plotly as pt
 
 df = pd.read_csv("india.csv")
+
+st.set_page_config(page_title="India Data Analysis", page_icon=":bar_chart:", layout="wide")
